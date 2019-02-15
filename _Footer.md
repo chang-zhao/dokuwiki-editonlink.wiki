@@ -1,2 +1,2 @@
  * [On DokuWiki site](https://www.dokuwiki.org/plugin:editonlink)
- * [Live test / demo](https://xxx.obschy.ru/editonlink/test.php)
+ * Temporarily off, due to hosting provider Hiformance ran away with my money [Live test / demo](https://xxx.obschy.ru/editonlink/test.php)
